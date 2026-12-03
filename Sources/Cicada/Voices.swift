@@ -27,7 +27,7 @@ enum VoiceCatalog {
     nonisolated(unsafe) static var service: Service = .ming
 
     static let languages: [(key: String, title: String)] = [
-        ("en", "English"), ("zh", "中文"), ("ja", "日本語"), ("ko", "한국어"),
+        ("ar", "العربية"), ("en", "English"), ("zh", "中文"), ("ja", "日本語"), ("ko", "한국어"),
         ("es", "Español"), ("fr", "Français"), ("de", "Deutsch"), ("pt", "Português"),
     ]
 
@@ -96,6 +96,7 @@ enum VoiceCatalog {
 
     static func sample(for language: String) -> String {
         switch key(for: language) {
+        case "ar": "مرحباً بالجميع. دعونا نراجع جدول العمل ونحدد الخطوات التالية."
         case "zh": "谢谢大家。我们来看一下上线时间表，并确定谁负责麦克风测试。"
         case "ja": "皆さん、ありがとうございます。発売スケジュールを確認しましょう。"
         case "ko": "감사합니다. 출시 일정을 함께 확인해 보겠습니다."
