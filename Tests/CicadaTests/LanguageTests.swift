@@ -59,7 +59,7 @@ import Testing
 @Suite struct FollowSystemTests {
     @Test(arguments: [
         (["zh-Hans-CN"], "zh-CN"), (["en-US"], "en"), (["en-CA", "zh-Hans-CA"], "zh-CN"),
-        (["ja-JP", "zh-Hant-TW"], "zh-TW"), (["ja-JP", "en-US"], "ja"), (["String"](), "zh-CN"),
+        (["ja-JP", "zh-Hant-TW"], "zh-TW"), (["ja-JP", "en-US"], "ja"), ([String](), "zh-CN"),
     ])
     func myLanguageIsChineseWhenListed(prefs: [String], mine: String) {
         #expect(myLanguage(systemLanguages: prefs) == mine)
